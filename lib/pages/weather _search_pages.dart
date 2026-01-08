@@ -93,6 +93,7 @@ class CityInputField extends StatelessWidget {
     final weatherCubit = context.read<WeatherCubit>();
     weatherCubit.getWeather(cityName);
   }
+
   */
   void submitCityName(BuildContext context, String cityName) {
     final weatherBloc = context.read<WeatherBloc>();
